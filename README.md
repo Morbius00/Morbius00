@@ -49,8 +49,6 @@
 
 <img src="https://komarev.com/ghpvc/?username=Morbius00&label=PROFILE+VIEWS&color=ff4d1c&style=for-the-badge" alt="Profile views">
 
-<br><br>
-
 <a href="https://github.com/Morbius00/Morbius00/issues/new?title=star%3Agold&body=Just+press+the+green+button+to+place+your+star."><img src="assets/sky.svg" width="100%" alt="A constellation made of visitors' stars"></a>
 
 Pick a colour, press the green button, and your username becomes a star here.
