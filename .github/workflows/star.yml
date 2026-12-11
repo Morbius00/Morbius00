@@ -1,0 +1,34 @@
+name: Add a visitor star
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: sky
+  cancel-in-progress: false
+  queue: max
+jobs:
+  star:
+    if: startsWith(github.event.issue.title, 'star:')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Draw the star
+        env:
+          STAR_USER: ${{ github.event.issue.user.login }}
+          STAR_TITLE: ${{ github.event.issue.title }}
+        run: python3 scripts/sky.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/stars.json assets/sky.svg
+          git diff --cached --quiet || (git commit -m "A new star in the sky" && git push)
+      - name: Thank the visitor
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue close ${{ github.event.issue.number }} --repo ${{ github.repository }} --comment "Your star is in the sky. Refresh the profile in a few minutes to find it."
