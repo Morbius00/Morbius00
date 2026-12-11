@@ -1,3 +1,13 @@
+<div align="right">
+<img src="assets/signal.svg" height="30" alt="Signal me">
+<a href="https://rajcraftstudio.tech/" title="Portfolio"><img src="assets/icons/globe.svg" height="30" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/raj-saha00/" title="LinkedIn"><img src="assets/icons/linkedin.svg" height="30" alt="LinkedIn"></a>
+<a href="https://github.com/Morbius00" title="GitHub"><img src="assets/icons/github.svg" height="30" alt="GitHub"></a>
+<a href="mailto:rajsaha20026@gmail.com" title="Email"><img src="assets/icons/mail.svg" height="30" alt="Email"></a>
+<a href="https://youtube.com/@rajsaha" title="YouTube"><img src="assets/icons/youtube.svg" height="30" alt="YouTube"></a>
+<a href="https://instagram.com/_widden_dream_" title="Instagram"><img src="assets/icons/instagram.svg" height="30" alt="Instagram"></a>
+</div>
+
 <div align="center">
 
 <img src="assets/hero.svg" width="100%" alt="Raj Saha, Software Developer Engineer, above a black hole pulling in his tech stack">
@@ -38,10 +48,6 @@
 <img src="assets/stats.svg" width="100%" alt="GitHub activity: contributions, streaks, commits and a yearly graph">
 
 <img src="https://komarev.com/ghpvc/?username=Morbius00&label=PROFILE+VIEWS&color=ff4d1c&style=for-the-badge" alt="Profile views">
-
-<img src="assets/contact.svg" width="100%" alt="Get in touch">
-
-<a href="https://rajcraftstudio.tech/"><b>Portfolio</b></a> &emsp; <a href="https://www.linkedin.com/in/raj-saha00/"><b>LinkedIn</b></a> &emsp; <a href="mailto:rajsaha20026@gmail.com"><b>Email</b></a> &emsp; <a href="https://youtube.com/@rajsaha"><b>YouTube</b></a> &emsp; <a href="https://instagram.com/_widden_dream_"><b>Instagram</b></a>
 
 <br><br>
 
