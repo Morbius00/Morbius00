@@ -1,4 +1,5 @@
 <div align="right">
+<img src="https://hits.sh/github.com/Morbius00/Morbius00.svg?style=for-the-badge&label=PROFILE%20VIEWS&color=ff4d1c&labelColor=000000&extraCount=0" height="30" alt="Profile views">
 <img src="assets/signal.svg" height="30" alt="Signal me">
 <a href="https://rajcraftstudio.vercel.app/" title="Portfolio"><img src="assets/icons/globe.svg" height="30" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/raj-saha00/" title="LinkedIn"><img src="assets/icons/linkedin.svg" height="30" alt="LinkedIn"></a>
@@ -46,8 +47,6 @@
 <p><a href="https://axora-bot.vercel.app/"><img src="assets/axora.svg" width="40%" alt="AXORA: Ten specialist agents with live streaming replies and retrieval over documents."></a> <a href="https://github.com/Morbius00/Nuvo-Frontend"><img src="assets/nuvo.svg" width="40%" alt="NUVO: Scans receipts, tracks spending and has LUNA, a built-in money assistant."></a><br><a href="https://vikray.vercel.app/"><img src="assets/vikray.svg" width="40%" alt="VIKRAY: Try products on in AR before buying, with 50+ 3D models running at 60 FPS."></a> <a href="https://github.com/Morbius00/EZ-API-Wrapper"><img src="assets/ezapi.svg" width="40%" alt="EZ-API: A wrapper that takes the repetition out of frequent API requests."></a></p>
 
 <img src="assets/stats.svg" width="100%" alt="GitHub activity: contributions, streaks, commits and a yearly graph">
-
-<img src="https://komarev.com/ghpvc/?username=Morbius00&label=PROFILE+VIEWS&color=ff4d1c&style=for-the-badge" alt="Profile views">
 
 <a href="https://github.com/Morbius00/Morbius00/issues/new?title=star%3Agold&body=Just+press+the+green+button+to+place+your+star."><img src="assets/sky.svg" width="100%" alt="A constellation made of visitors' stars"></a>
 
