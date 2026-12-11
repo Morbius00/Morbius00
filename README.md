@@ -1,11 +1,11 @@
 <div align="right">
 <img src="assets/signal.svg" height="30" alt="Signal me">
-<a href="https://rajcraftstudio.tech/" title="Portfolio"><img src="assets/icons/globe.svg" height="30" alt="Portfolio"></a>
+<a href="https://rajcraftstudio.vercel.app/" title="Portfolio"><img src="assets/icons/globe.svg" height="30" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/raj-saha00/" title="LinkedIn"><img src="assets/icons/linkedin.svg" height="30" alt="LinkedIn"></a>
 <a href="https://github.com/Morbius00" title="GitHub"><img src="assets/icons/github.svg" height="30" alt="GitHub"></a>
 <a href="mailto:rajsaha20026@gmail.com" title="Email"><img src="assets/icons/mail.svg" height="30" alt="Email"></a>
-<a href="https://youtube.com/@rajsaha" title="YouTube"><img src="assets/icons/youtube.svg" height="30" alt="YouTube"></a>
-<a href="https://instagram.com/_widden_dream_" title="Instagram"><img src="assets/icons/instagram.svg" height="30" alt="Instagram"></a>
+<a href="https://instagram.com/_ssupraj" title="Instagram"><img src="assets/icons/instagram.svg" height="30" alt="Instagram"></a>
+<a href="https://youtube.com/@Techdooms" title="YouTube"><img src="assets/icons/youtube.svg" height="30" alt="YouTube"></a>
 </div>
 
 <div align="center">
